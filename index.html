@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="دفاتر تلوين رقمية ممتعة للأطفال — حمّلها واطبعها في أي وقت."
+    />
+    <meta name="theme-color" content="#fffaf4" />
+    <title>لَوِّنها — متعة صغيرة، خيال كبير</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>معاينات مجانية لدفاتر التلوين</span>
+      <span class="announcement-divider" aria-hidden="true">✦</span>
+      <span>حمّل واطبع فورًا — متعة بلا انتظار</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="لَوِّنها، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">ل</span>
+        <span>لَوِّنها<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#shop">تصفّح الدفاتر</a>
+        <a href="#why-us">لماذا لَوِّنها؟</a>
+        <a href="#footer">تواصل معنا</a>
+      </nav>
+      <a class="header-download" href="#shop">حمّلي دفاتر التلوين <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span aria-hidden="true">✳</span> عالم من الألوان بين يديك</div>
+          <h1>كل صفحة<br />حكاية <span>تلوّنها.</span></h1>
+          <p>
+            دفاتر تلوين لطيفة تفتح أبواب الخيال. شاهدي صفحات المعاينة،
+            واختاري مغامرة طفلك القادمة.
+          </p>
+          <div class="hero-actions">
+            <a href="#shop" class="button button-primary">اكتشفي الدفاتر <span aria-hidden="true">←</span></a>
+            <div class="happy-families">
+              <span class="book-count" aria-hidden="true">٦</span>
+              <span><strong>٦ دفاتر</strong><br />عينة من كل مغامرة</span>
+            </div>
+          </div>
+          <div class="hero-perks">
+            <span><b aria-hidden="true">✓</b> معاينة فورية</span>
+            <span><b aria-hidden="true">✓</b> PDF للطباعة</span>
+            <span><b aria-hidden="true">✓</b> مناسب للأعمار ٣+</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="دفتر تلوين مفتوح وأقلام ملونة">
+          <div class="art-sparkle sparkle-one">✦</div>
+          <div class="art-sparkle sparkle-two">✳</div>
+          <div class="sun-doodle"></div>
+          <div class="book">
+            <div class="book-page page-left">
+              <span class="page-doodle">🐻</span>
+              <span class="page-lines"></span>
+            </div>
+            <div class="book-page page-right">
+              <span class="page-doodle">🦋</span>
+              <span class="page-lines"></span>
+            </div>
+            <span class="book-ribbon"></span>
+          </div>
+          <div class="crayon crayon-pink"></div>
+          <div class="crayon crayon-yellow"></div>
+          <div class="crayon crayon-blue"></div>
+          <div class="hero-note">وقت الإبداع! <span>♡</span></div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="مميزات المتجر">
+        <div><span class="trust-icon mint">📖</span><span><strong>جرّبي قبل الشراء</strong><small>معاينة لكل دفتر</small></span></div>
+        <div><span class="trust-icon peach">🖨️</span><span><strong>صفحات للطباعة</strong><small>PDF بمقاس A4</small></span></div>
+        <div><span class="trust-icon lilac">🎨</span><span><strong>رسومات أصلية</strong><small>مغامرات مرحة للصغار</small></span></div>
+        <div><span class="trust-icon butter">💛</span><span><strong>لعب مفيد</strong><small>خيال وتركيز ومتعة</small></span></div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span aria-hidden="true">✳</span> اختاري مغامرتكم القادمة</div>
+            <h2>دفاتر يحبّها الصغار</h2>
+            <p>رسومات لطيفة، لحظات هادئة، وابتسامات ملوّنة.</p>
+          </div>
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="ابحثي عن دفتر..." aria-label="ابحثي عن دفتر تلوين" />
+          </label>
+        </div>
+
+        <div class="shop-controls">
+          <div class="category-list" role="group" aria-label="تصفية حسب الفئة">
+            <button class="category-chip active" type="button" data-category="all">كل الدفاتر <span>٦</span></button>
+            <button class="category-chip" type="button" data-category="animals">حيوانات</button>
+            <button class="category-chip" type="button" data-category="vehicles">سيارات ومركبات</button>
+            <button class="category-chip" type="button" data-category="fantasy">عالم الخيال</button>
+            <button class="category-chip" type="button" data-category="learning">تعلّم والعب</button>
+            <button class="category-chip" type="button" data-category="ocean">محيطات</button>
+            <button class="category-chip" type="button" data-category="farm">المزرعة</button>
+          </div>
+          <label class="sort-control">
+            <span>ترتيب حسب</span>
+            <select id="sort-select" aria-label="ترتيب المنتجات">
+              <option value="featured">الأكثر تميّزًا</option>
+                <option value="pages-high">الأكثر صفحات</option>
+                <option value="name">ترتيب أبجدي</option>
+            </select>
+          </label>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>ما لقينا دفتر بهذا الاسم. جرّبي كلمة ثانية! 🔎</p>
+        <div class="shop-footnote"><span aria-hidden="true">✦</span> شاهدي ٣ صفحات مجانية من كل دفتر — النسخ الكاملة تُضاف للبيع قريبًا</div>
+      </section>
+
+      <section class="why-section" id="why-us">
+        <div class="why-illustration" aria-hidden="true">
+          <div class="why-cloud">☁️</div>
+          <div class="why-heart">♥</div>
+          <div class="why-pencils">✏️ 🖍️</div>
+          <div class="why-card"><span>لَوِّنها</span><strong>وقتكم<br />أحلى سوا</strong><small>♡</small></div>
+        </div>
+        <div class="why-copy">
+          <div class="eyebrow"><span aria-hidden="true">✳</span> لأن التفاصيل الصغيرة تصنع فرقًا</div>
+          <h2>فسحة إبداع<br />بعيدًا عن الشاشات.</h2>
+          <p>لحظات بسيطة تجمعكم: ورقة، ألوان، وخيال طفلك اللي ما له حدود.</p>
+          <div class="why-points">
+            <div><span>01</span><p><strong>ملفات سهلة الاستخدام</strong><small>PDF واضح، جاهز للطباعة من أي جهاز.</small></p></div>
+            <div><span>02</span><p><strong>متعة تتكرر</strong><small>اطبعي صفحات طفلك المفضّلة كلما أحب.</small></p></div>
+            <div><span>03</span><p><strong>مناسبة للأيدي الصغيرة</strong><small>رسومات واضحة ومساحات واسعة للتلوين.</small></p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <div class="newsletter-icon" aria-hidden="true">💌</div>
+        <div>
+          <h2>نرسل لكِ فكرة ملوّنة؟</h2>
+          <p>اشتركي لتصلك الأنشطة الجديدة والعروض اللطيفة.</p>
+        </div>
+        <form id="newsletter-form" class="newsletter-form">
+          <label class="visually-hidden" for="email-input">بريدك الإلكتروني</label>
+          <input id="email-input" type="email" placeholder="بريدك الإلكتروني" required />
+          <button type="submit">خلّينا على تواصل <span aria-hidden="true">←</span></button>
+        </form>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">ل</span><span>لَوِّنها<span class="brand-dot">.</span></span></a>
+      <p>لحظات صغيرة، ذكريات ملوّنة. صُنع بحب للصغار وأهلهم.</p>
+      <span class="copyright">© ٢٠٢٦ لَوِّنها — جميع الحقوق محفوظة</span>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
